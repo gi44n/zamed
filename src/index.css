@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Altura total para telas full-viewport */
+html, body, #root {
+  height: 100%;
+}
+
+/* Reset mínimo */
+body {
+  margin: 0;
+}
+
+
